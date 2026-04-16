@@ -1,0 +1,46 @@
+# Backend - Visual Studio
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/*.user
+**/*.suo
+**/*.cache
+**/publish/
+**/publish-*/
+
+# Backend - ASP.NET Core
+**/appsettings.Development.json
+**/appsettings.Production.json
+
+# Frontend - Angular
+**/node_modules/
+**/dist/
+**/.angular/
+**/package-lock.json
+**/yarn.lock
+
+# Frontend - Environment
+**/environment.ts
+**/environment.prod.ts
+
+# IDE
+**/.idea/
+**/*.swp
+**/*.swo
+**/.DS_Store
+
+# Logs
+**/logs/
+**/*.log
+**/Logs/
+
+# Database
+**/*.db
+**/*.mdf
+**/*.ldf
+
+# Temporary files
+**/tmp/
+**/temp/
+**/.tmp/

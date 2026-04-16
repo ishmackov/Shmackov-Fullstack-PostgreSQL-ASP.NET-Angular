@@ -1,0 +1,324 @@
+.user-table-container {
+  padding: 24px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.user-table-card {
+  border-radius: 16px !important;
+  overflow: hidden;
+  background: white;
+}
+
+.card-header {
+  padding: 24px 24px 16px !important;
+  border-bottom: 1px solid #e0e0e0;
+  position: relative;
+}
+
+.card-title {
+  display: flex;
+  align-items: center;
+  font-size: 24px !important;
+  font-weight: 500 !important;
+  color: black;
+  margin-bottom: 8px !important;
+}
+
+.title-icon {
+  margin-right: 12px;
+  font-size: 28px;
+  width: 28px;
+  height: 28px;
+  color: #1976d2;
+}
+
+.header-actions {
+  position: absolute;
+  right: 24px;
+  top: 20px;
+}
+
+.search-container {
+  padding: 16px 0;
+}
+
+.search-field {
+  width: 100%;
+  max-width: 400px;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  min-height: 300px;
+}
+
+.loading-text {
+  margin-top: 24px;
+  font-size: 16px;
+  color: #666;
+}
+
+.error-container {
+  display: flex;
+  align-items: flex-start;
+  padding: 32px;
+  background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.error-icon {
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+  color: #c62828;
+  margin-right: 24px;
+}
+
+.error-content h3 {
+  margin: 0 0 12px 0;
+  color: #c62828;
+  font-size: 20px;
+}
+
+.error-content p {
+  margin: 0 0 20px 0;
+  color: #666;
+}
+
+.table-wrapper {
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 16px;
+}
+
+.user-table {
+  width: 100%;
+  background: white;
+}
+
+.column-icon {
+  font-size: 16px;
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+  vertical-align: middle;
+  color: #666;
+}
+
+.id-column {
+  width: 80px;
+}
+
+.id-cell {
+  text-align: center;
+}
+
+.id-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  color: black;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 12px;
+  min-width: 40px;
+  text-align: center;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+}
+
+.user-avatar {
+  margin-right: 8px;
+  color: #1976d2;
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+}
+
+.user-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.user-phone {
+  color: black;
+  font-size: 14px;
+}
+
+.user-date {
+  color: black;
+}
+
+.points-column {
+  text-align: center;
+}
+
+.points-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 13px;
+  min-width: 60px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+
+
+
+
+.table-row-highlight:hover {
+  background: #e1bee7 !important;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.empty-icon {
+  font-size: 80px;
+  width: 80px;
+  height: 80px;
+  color: #bdbdbd;
+  margin-bottom: 24px;
+}
+
+.empty-state h3 {
+  margin: 0 0 12px 0;
+  color: #333;
+  font-size: 24px;
+}
+
+.empty-state p {
+  margin: 0 0 24px 0;
+  font-size: 16px;
+}
+
+.sql-example {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: left;
+  max-width: 600px;
+  margin: 20px auto;
+  position: relative;
+}
+
+.sql-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #1976d2;
+}
+
+.sql-example pre {
+  margin: 0;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: #d32f2f;
+  overflow-x: auto;
+}
+
+.retry-button {
+  margin-top: 24px;
+}
+
+code {
+  background: #f5f5f5;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  color: #d32f2f;
+}
+
+/* Анимации */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.user-table-card {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Ховер эффекты */
+.mat-mdc-row {
+  transition: background-color 0.2s ease;
+}
+
+.mat-mdc-row:hover {
+  background-color: #f5f5f5 !important;
+}
+
+/* Адаптивность - ТЕЛЕФОН БОЛЬШЕ НЕ СКРЫВАЕТСЯ */
+@media (max-width: 1200px) {
+  .user-table-container {
+    padding: 16px;
+  }
+}
+
+/* Телефон теперь всегда виден */
+@media (max-width: 960px) {
+  /* Ничего не скрываем */
+}
+
+@media (max-width: 600px) {
+  .user-table-container {
+    padding: 8px;
+  }
+  
+  .card-title {
+    font-size: 20px !important;
+  }
+  
+  .header-actions {
+    right: 16px;
+    top: 16px;
+  }
+}
+
+/* Кастомный скролл для таблицы */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.table-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
